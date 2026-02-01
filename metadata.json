@@ -1,0 +1,5 @@
+{
+  "name": "Fahm Biotechnology Website",
+  "description": "A responsive React and Tailwind CSS single-page application for Fahm, a company focused on biotechnology innovation with AI. Includes a functional contact form powered by Gemini API.",
+  "requestFramePermissions": []
+}
